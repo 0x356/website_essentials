@@ -44,32 +44,25 @@
     },
     "content_for_index": [],
     "blocks": {
-      "12657775114333427046": {
-        "type": "shopify://apps/essential-countdown/blocks/app_embed/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
-        "disabled": false,
-        "settings": {}
-      },
       "15683396631634586217": {
         "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
         "disabled": false,
         "settings": {
+          "greeting_message": "",
           "button_color": "#000000",
-          "secondary_color": "#FFFFFF",
-          "ternary_color": "#6A6A6A",
           "button_icon": "chat_bubble",
           "button_text": "chat_with_us",
           "button_horizontal_position": "bottom_right",
-          "button_vertical_position": "lowest",
-          "greeting_message": ""
+          "button_vertical_position": "lowest"
         }
       }
     },
     "color_schemes": {
       "background-1": {
         "settings": {
-          "colors_text": "#000000",
-          "colors_secondary_text": "#737373",
-          "colors_text_title": "#000000",
+          "colors_text": "#FFFFFF",
+          "colors_secondary_text": "#E3E3E3",
+          "colors_text_title": "#FFFFFF",
           "colors_background_1": "#ffffff",
           "colors_background_2": "#f6f6f6",
           "background_gradient": "",

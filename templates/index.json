@@ -9,47 +9,26 @@
  */
 {
   "sections": {
-    "rich_text_4PfMdb": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_DEhaLq": {
-          "type": "heading",
-          "settings": {
-            "heading": "<p><strong>S2 COLLECTION IS NOW AVAILABLE</strong></p><p><br/><strong>40% OFF BLACK FRIDAY SALES&nbsp;</strong></p><p></p>",
-            "heading_size": "h4"
-          }
-        },
-        "text_DBc6hb": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Description for your section.</p>"
-          }
-        },
-        "button_X9QD9w": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_label": "Subscribe",
-            "button_link": "",
-            "button_style": "secondary"
-          }
-        }
-      },
-      "block_order": [
-        "heading_DEhaLq",
-        "text_DBc6hb",
-        "button_X9QD9w"
-      ],
-      "name": "t:sections.rich-text.presets.name",
+    "image_banner_3XiArX": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "color_scheme": "background-1",
         "full_width": true,
-        "content_horizontal": "center",
-        "margin_top": "s",
-        "margin_bottom": "s",
-        "padding_top": "no-indent",
-        "padding_bottom": "no-indent"
+        "color_scheme": "background-1",
+        "heading": "&nbsp;40% DISCOUNT FOR BLACK FRIDAY",
+        "description": "<h4>S2 COLLECTION NOW AVAILABLE</h4>",
+        "text_align": "left",
+        "text_vertical": "center",
+        "button_label": "SHOP NOW",
+        "button_link": "shopify://collections/all",
+        "button_style": "secondary",
+        "image": "shopify://shop_images/IMG_7803.jpg",
+        "image_size": "medium",
+        "overlay_opacity": 0,
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent",
+        "padding_top": "s",
+        "padding_bottom": "s"
       }
     },
     "main": {
@@ -222,7 +201,7 @@
     }
   },
   "order": [
-    "rich_text_4PfMdb",
+    "image_banner_3XiArX",
     "main",
     "slideshow_64tNBL",
     "products_grid_DwEH3g",
