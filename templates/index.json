@@ -138,7 +138,7 @@
       "type": "products-grid",
       "settings": {
         "products_per_page": 11,
-        "sort": "alphabetical",
+        "sort": "date_reversed",
         "heading": "",
         "description": "",
         "button_label": "",
