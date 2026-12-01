@@ -129,7 +129,7 @@
         "show_vendor": false,
         "show_collection_name": true,
         "show_desc": false,
-        "show_color_swatch": false,
+        "show_color_swatch": true,
         "image_ratio": "portrait",
         "image_fit": "cover",
         "margin_top": "no-indent",
