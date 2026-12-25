@@ -18,7 +18,7 @@
         "heading": "&nbsp;40% OFF EVERYTHING",
         "description": "<p><strong>YOUR LAST CHANCE TO SHOP OUR CURRENT COLLECTION. NO RESTOCKS !</strong></p>",
         "text_align": "center",
-        "text_vertical": "center",
+        "text_vertical": "flex-start",
         "button_label": "SHOP THE SALE",
         "button_link": "shopify://collections/all",
         "button_style": "secondary",
