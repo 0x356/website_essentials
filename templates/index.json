@@ -22,7 +22,7 @@
         "button_label": "SHOP THE SALE",
         "button_link": "shopify://collections/all",
         "button_style": "secondary",
-        "image": "shopify://shop_images/IMG_7774.jpg",
+        "image": "shopify://shop_images/IMG_3710.jpg",
         "image_size": "adapt",
         "overlay_opacity": 25,
         "margin_top": "no-indent",
@@ -117,7 +117,7 @@
       "type": "products-grid",
       "settings": {
         "products_per_page": 11,
-        "sort": "date_reversed",
+        "sort": "date",
         "heading": "",
         "description": "",
         "button_label": "",
